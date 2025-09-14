@@ -1,0 +1,5 @@
+fastapi[standard]
+uvicorn
+httpx
+motor
+python-dotenv
